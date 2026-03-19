@@ -1,0 +1,10 @@
+.cer
+.crt
+*.pem
+*.p12
+*.pfx
+*.key
+*.der
+.vscode/
+*.swp
+.DS_Store
